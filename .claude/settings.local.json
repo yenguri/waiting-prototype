@@ -6,7 +6,11 @@
       "Bash(npm run build:*)",
       "Bash(npx tsc:*)",
       "Bash(open http://localhost:5173/)",
-      "Bash(tree:*)"
+      "Bash(tree:*)",
+      "Bash(git pull:*)",
+      "Bash(git checkout:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
     ]
   }
 }
